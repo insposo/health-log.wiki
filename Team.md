@@ -11,8 +11,9 @@
 
 ### Challenge: "Health Log for Athletes"
 
-* [Demo](https://healthlog.trayn.com/)
+* _Demo_ (coming soon)
 * [Code](https://github.com/insposo/health-log)
+* _Presentation_ (coming soon)
 
 ### Architektur
 
